@@ -1,0 +1,1 @@
+scr_screenshake(0,0)

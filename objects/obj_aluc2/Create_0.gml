@@ -1,0 +1,10 @@
+image_blend = c_black
+image_alpha = 0
+vanish = false
+velh = 0
+maxvelh = 4
+acel = .2
+velv = 0
+grav = .2
+alvo = noone
+timer = 10 * 60

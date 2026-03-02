@@ -1,0 +1,9 @@
+velh = 0
+maxvelh = 4
+velv = 0
+grav = .2
+vanish = false
+image_speed = 2
+timer = 10 * 60
+stepvol = 0
+screens = 5
